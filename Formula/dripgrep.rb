@@ -1,26 +1,26 @@
 class Dripgrep < Formula
   desc "ripgrep-class search for structured data (Parquet, Arrow, DuckDB, SQLite, Excel, CSV/JSONL)"
   homepage "https://github.com/jonasfoe/dripgrep"
-  version "0.7.0"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/jonasfoe/dripgrep/releases/download/v#{version}/dripgrep-darwin-arm64.tar.gz"
-      sha256 "ccf3a66e3910237a6f6355146ae0722c043dcb682816e721b2ebaec96cbbd9ae"
+      sha256 "3cb9d1117a67934a5f3f811a3a33321bd83bbdf4004d552ad4d1558806fbb9d6"
     else
       url "https://github.com/jonasfoe/dripgrep/releases/download/v#{version}/dripgrep-darwin-x64.tar.gz"
-      sha256 "36129093aa1d59029d1a5aaabe33e1a4cacdca57af7db1690673d6b564f1fd01"
+      sha256 "940bb757bfa4038d39b9604aa8373e9868dd37d9ce4b2b15d3ea41e397e73934"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/jonasfoe/dripgrep/releases/download/v#{version}/dripgrep-linux-arm64.tar.gz"
-      sha256 "e9850ac218d37ec55f340b67ab0f13afa1ccf8df24a5cb3027e90e2489144dae"
+      sha256 "5e09f55ce1f60e0466dc91d95108ce5393269e8dfe5416807ad65ad991a68a59"
     else
       url "https://github.com/jonasfoe/dripgrep/releases/download/v#{version}/dripgrep-linux-x64.tar.gz"
-      sha256 "36726f85abad47971c5f92902afb43486706a455359a16c734b7fa6d8f1b1409"
+      sha256 "1234d79d9019bda7bcb8ccbaed5841e44f07e7be691f8adc9cae89c3d3f1ee92"
     end
   end
 
